@@ -1,0 +1,36 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.egg
+*.egg-info/
+dist/
+build/
+
+# --- Virtual environment ---
+venv/
+env/
+.venv/
+.env/
+
+# --- SQLite databases ---
+*.sqlite
+*.sqlite3
+*.db
+
+# --- Logs ---
+*.log
+
+# --- OS-specific ---
+.DS_Store
+Thumbs.db
+
+# --- IDE / Editor settings ---
+.vscode/
+.idea/
+
+# --- Environment variables ---
+.env
+*.env
